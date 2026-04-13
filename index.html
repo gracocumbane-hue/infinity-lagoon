@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Infinity Lagoon | Ethereal Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#606847",
+                        "secondary-container": "#dee7be",
+                        "on-secondary-fixed": "#171e05",
+                        "tertiary-fixed-dim": "#d5c5a8",
+                        "outline": "#82756a",
+                        "primary-fixed": "#ffdcbd",
+                        "tertiary-container": "#80735b",
+                        "secondary-fixed": "#dee7be",
+                        "surface-bright": "#fcf9f3",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#f0bd8a",
+                        "on-secondary-fixed-variant": "#424a2c",
+                        "surface-container-low": "#f6f3ed",
+                        "surface-tint": "#7d562d",
+                        "on-tertiary-fixed": "#231a08",
+                        "on-background": "#1c1c18",
+                        "on-primary-fixed-variant": "#623f18",
+                        "tertiary": "#675a43",
+                        "inverse-surface": "#31312d",
+                        "outline-variant": "#d4c4b7",
+                        "on-tertiary-fixed-variant": "#504530",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#f2e0c3",
+                        "surface": "#fcf9f3",
+                        "on-primary-container": "#fffbff",
+                        "surface-container": "#f0eee8",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1c1c18",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#50453b",
+                        "on-tertiary-container": "#fffbff",
+                        "surface-dim": "#dcdad4",
+                        "inverse-on-surface": "#f3f0ea",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#f0bd8a",
+                        "secondary-fixed-dim": "#c2cba4",
+                        "secondary": "#5a6242",
+                        "primary-container": "#966c41",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e5e2dc",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#ebe8e2",
+                        "primary": "#7a542b",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f3",
+                        "on-primary-fixed": "#2c1600",
+                        "surface-variant": "#e5e2dc"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; -webkit-font-smoothing: antialiased; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .modal-backdrop { background-color: rgba(0, 0, 0, 0.4); backdrop-filter: blur(4px); }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface leading-relaxed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f3]/70 backdrop-blur-xl shadow-[0_40px_40px_rgba(28,28,24,0.06)] flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#7a542b]" data-icon="waves">waves</span>
+<h1 class="font-manrope text-2xl font-extrabold tracking-tighter text-[#7a542b]">Infinity Lagoon</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center bg-surface-container-high text-on-surface p-2 rounded-full shadow-sm active:scale-95 transition-transform" onclick="document.getElementById('schedule-modal').classList.remove('hidden')">
+<span class="material-symbols-outlined text-xl">schedule</span>
+</button>
+<button class="bg-[#7a542b] text-white px-5 py-2 rounded-full font-bold text-sm shadow-md active:scale-95 transition-transform">
+                Booking
+            </button>
+</div>
+</header>
+<main class="pt-20 pb-32">
+<!-- Hero Section -->
+<section class="px-6 mb-12">
+<div class="relative h-[480px] w-full rounded-xl overflow-hidden shadow-2xl">
+<img alt="Serene Lagoon View" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRL2f1aA9YJzxT8mQaRSTO7qJSJsPmHkdfSXm09_tvYQ29nE6ESBgcid4fRqAh6LNnrv4PRyDCgaCuzabzUu2KNBBkbTi4zwVY-CKALcKRh9zbmGhswQpw1AAAdPFqbOslhSZbLmQlhM4znLSZq279-WDXYMbZHZA_-37WtiLpEarqmEcP_Smo37ogWfHV0VeAvDLxgLrdQVLgpQTd4bvlslo5LG3wXe8J9uNEhraji0d9lf9VUrkegi1u2zV6iyOSrtenvudmzqQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h2 class="text-white text-4xl font-extrabold tracking-tight mb-4 leading-tight">Your Private Oasis <br/>Awaits</h2>
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-8 py-4 rounded-full font-bold shadow-lg active:scale-95 transition-transform">
+                        Explore the Lagoon
+                    </button>
+</div>
+</div>
+</section>
+<!-- Experience Categories -->
+<section class="mb-12 px-6">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-bold tracking-tight">Experience Categories</h3>
+<span class="text-primary font-semibold text-sm">View All</span>
+</div>
+<div class="grid gap-4">
+<div class="grid grid-cols-3 gap-y-6 gap-x-4 w-full">
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-2xl">home</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Entry</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-2xl">concierge</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Services</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-2xl">event</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Events</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface shadow-sm" onclick="document.getElementById('schedule-modal').classList.remove('hidden')">
+<span class="material-symbols-outlined text-2xl">schedule</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Schedule</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-2xl">restaurant</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Meals</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface shadow-sm">
+<span class="material-symbols-outlined text-2xl">calendar_month</span>
+</div>
+<span class="text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Booking</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Services Section -->
+<section class="mb-12">
+<div class="px-6 mb-6 flex justify-between items-center">
+<h3 class="text-2xl font-extrabold tracking-tight">Our Services</h3>
+</div>
+<div class="grid grid-cols-2 gap-4 px-6">
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col items-start gap-3 shadow-sm border border-outline-variant/10">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">pool</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Pool Party</h4>
+<p class="text-xs text-on-surface-variant mt-1">Vibrant aquatic celebrations</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col items-start gap-3 shadow-sm border border-outline-variant/10">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">music_note</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Live Events</h4>
+<p class="text-xs text-on-surface-variant mt-1">Soul-stirring performances</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col items-start gap-3 shadow-sm border border-outline-variant/10">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">cake</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Birthday Party</h4>
+<p class="text-xs text-on-surface-variant mt-1">Bespoke birthday memories</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col items-start gap-3 shadow-sm border border-outline-variant/10">
+<div class="w-10 h-10 rounded-full bg-primary-fixed-dim flex items-center justify-center text-on-primary-fixed-variant">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Restaurant</h4>
+<p class="text-xs text-on-surface-variant mt-1">Gourmet lagoon-side dining</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col items-start gap-3 shadow-sm border border-outline-variant/10">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined">stars</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">VIP Area</h4>
+<p class="text-xs text-on-surface-variant mt-1">Exclusive sanctuary access</p>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col items-start gap-3 shadow-sm border border-outline-variant/10">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined">deck</span>
+</div>
+<div>
+<h4 class="font-bold text-sm">Roof Top Area</h4>
+<p class="text-xs text-on-surface-variant mt-1">Panoramic sky terrace</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Meals Section -->
+<section class="mb-12">
+<div class="px-6 mb-6 flex justify-between items-center">
+<h3 class="text-2xl font-extrabold tracking-tight">Meals</h3>
+<span class="text-primary font-semibold text-sm">Menu</span>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar px-6">
+<div class="flex-none w-64 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/10">
+<div class="relative h-64">
+<img alt="Fish and Chips" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujI74XYBG7hYi6TrXk9ofvqAzlW-5WO3QttQ7ihKRRf_p7I7gnnNSvAtgbMgGSICJGYqIu1AREdK2Uv8ZeyaWKpzww59e8LsGReO-4RDTaS4NqnV-rTTxAQOpTHRlO-CH0QoUswLzrMWKzU3RxtQfl0ziNLNSLx5_IyohAQtuxxLBJpgn1IBafhjblzi0TA1GFNGxTGm-_FT0ZFN6AOjo0wkt1PKmoejDOAQLD4vURM5y3Kb2wtK1rJLbvoBlX1N4FJAVdSyAPR0w"/>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-sm text-on-surface">Golden Fish &amp; Chips</h4>
+<p class="text-xs text-on-surface-variant mt-1">Crispy fillet served with lemon and tartar</p>
+</div>
+</div>
+<div class="flex-none w-64 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/10">
+<div class="relative h-64">
+<img alt="Grilled Chicken" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhNzmFN6GZOSLROUNnDWKIsF5s1ti-KCcVVL6tVYd3K5FOS_XNwxTJt6-usLih0NXDoChSGP6JvIn8lLSflOKk_aEOkvJeOjxXB8t8NTM2DKGOaUlxaSNbI1icI6yYz5KOVEE5JlnZsbTGjcNZaUaKshYHRLsr_ACbPyhWbDnXGD3KDiCWhW9y2tgYKUPMbs4kq5Ynsj2ccXyB37Oh8YeIxXSKEFOO8IAdjOQkEFgxZpkEuCU4VYbS6f9hfdnd_VsQ5WD_MPJNRXQ"/>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-sm text-on-surface">Peri-Peri Quarter Chicken</h4>
+<p class="text-xs text-on-surface-variant mt-1">Flame-grilled with seasonal sides</p>
+</div>
+</div>
+<div class="flex-none w-64 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/10">
+<div class="relative h-64">
+<img alt="Ribs and Fries" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ugnVB1wCVEv3ocZoMncuKSPRr2h4ewMeeJeqVYDNJFj4vh0Fyq7epwkhPYZ59nxqBoP0yX7mSuBNDqTrvoXL3w7JOC_cqjpHWTRKE7XI4vH7vY6vhVIzmmyaVSFzbbwS7enKDQMlkfVGuk1Qzvx3ZL8K9-9Wq4jrf637i4cgm_QdGhWLAcTk0St-qDLOk19y3Vj7oDp07B-mI-nsnNaKL5oNZFOEtIz9_l7R7Jt24HlLsv7MUtPbaL_A62w9ZbFRAn2zWY-mSNe"/>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-sm text-on-surface">Basted Beef Ribs</h4>
+<p class="text-xs text-on-surface-variant mt-1">Slow-cooked and glazed to perfection</p>
+</div>
+</div>
+<div class="flex-none w-64 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/10">
+<div class="relative h-64">
+<img alt="T-Bone Steak" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uiYINJ-3CSCYdNni5xsiRur1dC1TYZ0Yd4cTDl7W7KRksWHZP8uX_7KIH-m-0nxHcdkWRrrazR1_4KDdryEctySejLUVq7vZMNCxbUQv5dOBpirAHSSa3ulFtrR8m_Ld-qcnvEYznnaE1MO3GeEw54HdB5feiMwVVfIatYLVGnrY1FS38tV_jV1BtzwCQOPOh3g0Les-GSJ1KF9FrJHssaLlLXIpyJd2wn3a_tISVX60oBqOmvjC74TwBU8jVUU_mkCAh-aIjDe3g"/>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-sm text-on-surface">Signature T-Bone</h4>
+<p class="text-xs text-on-surface-variant mt-1">Prime cut served with dipping sauces</p>
+</div>
+</div>
+<div class="flex-none w-64 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm border border-outline-variant/10">
+<div class="relative h-64">
+<img alt="Chicken Wings" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uicZF9KbqjuTokAA30pZisGhz3351f4BtzIOKM9xICtRPb3t6RLAe_g2Ov8EwaEnrwAEGROZus4gv4mzHUPdG8RQd-X_RznbMVV4QCVPXtunBbVz9J8pF1pZ-ejkk6y5RWO4IxAIdV-NufzbM9tFLziKVdhm_C554rKZlPJXfJCU07nVFFrtnNKUoHNC-_zbZlmwgrNEpnHKiPRi8OhKSJVUbUryaCzvQ9-QQ1b_bB3s1XMQnB8xPCZRDD4ELo6zWQuM0BS8vs"/>
+</div>
+<div class="p-4">
+<h4 class="font-bold text-sm text-on-surface">Spicy Buffalo Wings</h4>
+<p class="text-xs text-on-surface-variant mt-1">Honey-glazed wings with onion rings</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Top Picks -->
+<section class="mb-12">
+<div class="px-6 mb-6">
+<h3 class="text-2xl font-extrabold tracking-tight">Top Picks</h3>
+</div>
+<div class="flex flex-col gap-8 px-6">
+<!-- Large Featured Card -->
+<div class="relative rounded-lg overflow-hidden bg-surface-container-lowest shadow-sm group">
+<div class="aspect-[4/5] w-full relative">
+<img alt="Lagoon Villa" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeWOVeNvuUNSZB4-azBXjBcNdFnZ0ojqIZjXLTyvzSglLLjr0Ji3lDwP2DtfRuG6DLsRW8v4D5vkjtrXVEkRhHCk43LBuASPueZbFIwyU1OUsUfIbYNF8DtJeCCWweU-NvaNiYmdgqIohS3NiTTrvUQxFRk3B0_lQbggbOc2JfAv0jqD1nytXaGFIYU842LJpKi2kxvuI2OqturXiCEAvsnzsNWrH8Vf8KmYnCigvLvQXOQO_new_6aP483K3SuWrXhwPK2TqkcS8"/>
+<div class="absolute top-4 right-4 bg-white/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="text-xl font-bold text-on-surface">Royal Azure Villa</h4>
+<span class="text-primary font-bold text-lg">$1,250<span class="text-xs text-on-surface-variant font-normal">/night</span></span>
+</div>
+<p class="text-on-surface-variant text-sm line-clamp-2">Experience the ultimate sanctuary with panoramic views of the lagoon and private access to the crystalline waters.</p>
+</div>
+</div>
+<!-- Secondary Split Cards -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm">
+<div class="aspect-square relative">
+<img alt="Sunset Cruise" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-_pXnDdy0RtrzW-SJqTZiQFPwcsiqS9_0wCpnzkNYLuRv-hOWKDq8tXi7fcwuxztjGHz5XmhEGUDYVI7vDehzAmUOhde4-bqya4B1MoM6fnWc23vg3ZxF0eF1RlhdxDLy70W2zgHOZdghvkv5kzhiVzVsNRG4OJZb5R7mTMfc-UMrOIKkGWexovKEpFsHOrbzn7iU4Wrnjws1erjpHz76s_UXd8sNwLOThIptw-cO_koJt8HXQnhFk015hRax0JxzKEsJ4ajkqrI"/>
+</div>
+<div class="p-3">
+<h4 class="font-bold text-sm">Zenith Sunset Cruise</h4>
+<p class="text-primary text-xs font-bold mt-1">$180</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm">
+<div class="aspect-square relative">
+<img alt="Coral Dining" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp0KSPiETPo6exW14CjfgHMdOIh37llJ2R1oFWr82bWHgvYAw08KSVlP9MuyPihI-p9z4TOCT5EaQsnsSUGdArFuuj5R8SWEA9erYvWEhhhon6jv8lB2Rie-RormA0zoTkwCNhh28SuD4iVNCRypSgLioL0Fdq1LPcxhdaSr6o-omjHt4glz5hw4Nuh0C2SXZ8wtfpYobzTpZ4YqRMVr6z9QhjO9TL-reyBGCbybVp-64tNi15Wcvly6cztH_F0kPTLl0oYhLBcME"/>
+</div>
+<div class="p-3">
+<h4 class="font-bold text-sm">Coral Reef Dining</h4>
+<p class="text-primary text-xs font-bold mt-1">$240</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- What's Trending -->
+<section class="mb-12">
+<div class="px-6 mb-6">
+<h3 class="text-xl font-extrabold tracking-tight">What's Trending</h3>
+</div>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar px-6">
+<div class="flex-none w-64 bg-surface-container rounded-lg p-4">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-fixed-dim">
+<img alt="User Profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsl-S62GAD6kQYQ1c_R4TC3u3cLeFw2NZ99FWoQHhPIQjZwIwZCQcjlzU0-kaKUvlEVB7EBxgwIMSU2wMRZXVtHpWJ-k1aulj264B8U6qByiXdSj55r3Nllq0pkk7n4k31Wfzchb1DMjPJJGlfLu_cVygG7v8UCw67NHH3cv9_7-lxje4wBzDV19vr94SkwyfxZSAGJemGp_ZMWCf_HL4V4TQ5ZFL7BctSt0N9pMN1T2fEtU6IO5wMOHHB6OMjUrFosmEr58poW9k"/>
+</div>
+<div>
+<p class="text-xs font-bold">Liam G. just booked</p>
+<p class="text-[10px] text-on-surface-variant">2 minutes ago</p>
+</div>
+</div>
+<p class="text-sm font-medium italic text-on-surface-variant">"The most peaceful escape I've ever found. Truly a sanctuary."</p>
+</div>
+<div class="flex-none w-64 bg-surface-container-low rounded-lg p-4 border border-outline-variant/10">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-secondary-fixed-dim">
+<img alt="User Profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeD5Zi7y0CZITcn_g6mxlyubfYKR3O6eN05fCdxktspaAFofTKSvX23E5YEhUHwUC7mP-agR-Uw3I0sD3B-WwDI2jS663MZvW5yR5F1tE4PM8WKJSSvIwC7DB7sFwhG_FvEOK3QB6LoOlcvDVo9Jk8ao65BnHs4hSFVejO4swZs1Y9wHNU5JqMdMkZHGgQ605tEZ7ZfsOf9nRD57dUXACpX69dYi8q1RNiRTquR7c2rOBbrm9TqmlEkkTb3LlPjzISc8pAFtIxvwQ"/>
+</div>
+<div>
+<p class="text-xs font-bold">Elena R. shared</p>
+<p class="text-[10px] text-on-surface-variant">15 minutes ago</p>
+</div>
+</div>
+<p class="text-sm font-medium italic text-on-surface-variant">"The private pool at the Azure Villa is life-changing. 10/10."</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Schedule Modal -->
+<div class="hidden fixed inset-0 z-[100] flex items-center justify-center px-6" id="schedule-modal">
+<div class="modal-backdrop absolute inset-0" onclick="document.getElementById('schedule-modal').classList.add('hidden')"></div>
+<div class="bg-surface-container-lowest w-full max-w-sm rounded-3xl p-8 relative z-10 shadow-2xl overflow-hidden">
+<div class="absolute top-0 right-0 p-4">
+<button class="text-on-surface-variant p-2" onclick="document.getElementById('schedule-modal').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container mb-6 shadow-sm">
+<span class="material-symbols-outlined text-3xl">hourglass_empty</span>
+</div>
+<h3 class="text-2xl font-extrabold tracking-tight mb-2">Trading Hours</h3>
+<p class="text-on-surface-variant text-sm mb-8">Plan your ethereal experience</p>
+<div class="w-full space-y-4">
+<div class="flex justify-between items-center py-3 border-b border-outline-variant/30">
+<span class="font-bold text-sm">Mon - Thurs</span>
+<span class="text-primary font-bold">09:00 - 21:00</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-outline-variant/30">
+<span class="font-bold text-sm">Fri - Sun</span>
+<span class="text-primary font-bold">09:00 - 00:00</span>
+</div>
+<div class="flex justify-between items-center py-3">
+<span class="font-bold text-sm">Public Holidays</span>
+<span class="text-primary font-bold">09:00 - 00:00</span>
+</div>
+</div>
+<button class="mt-8 w-full bg-primary text-white py-4 rounded-full font-bold shadow-lg active:scale-95 transition-transform" onclick="document.getElementById('schedule-modal').classList.add('hidden')">
+                    Close Schedule
+                </button>
+</div>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-8 pb-8 pt-4 bg-[#fcf9f3]/70 backdrop-blur-xl z-50 rounded-t-[3rem] shadow-[0_-20px_40px_rgba(28,28,24,0.06)]">
+<a class="flex flex-col items-center justify-center bg-[#7a542b] text-[#ffffff] rounded-full px-5 py-2 transition-all duration-500" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-0.5">Entry</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#50453b] opacity-60 hover:opacity-100 transition-opacity active:scale-90" href="#">
+<span class="material-symbols-outlined">concierge</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-0.5">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#50453b] opacity-60 hover:opacity-100 transition-opacity active:scale-90" href="#">
+<span class="material-symbols-outlined">restaurant</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-0.5">Meals</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#50453b] opacity-60 hover:opacity-100 transition-opacity active:scale-90" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-manrope text-[11px] font-semibold tracking-wide uppercase mt-0.5">Booking</span>
+</a>
+</nav>
+</body></html>
